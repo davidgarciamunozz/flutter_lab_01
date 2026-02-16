@@ -7,18 +7,7 @@ class MainScreen extends StatelessWidget{
   @override
   Widget build(BuildContext context){
     return Scaffold(
-      appBar: AppBar(
-        centerTitle: true,
-        title: const Text('Sign In')
-      ),
-      body: Padding(
-        padding: EdgeInsets.all(20),
-        child: const Column(
-          children: [
-            AuthCard(isSignUp: true,)
-          ],
-        ),
-      )
+      body: const AuthCard(isSignUp: true)
     );
   }
 }
